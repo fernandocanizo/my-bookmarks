@@ -92,6 +92,9 @@ Not sure how to call this category or where to put it, but this is basically for
 
 - [OpenSpec](https://openspec.dev/)
 
+- [OpenDesign](https://github.com/nexu-io)
+  The creators of several cool stuff, including OpenGame
+
 ## Compare
 
 - [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models)
